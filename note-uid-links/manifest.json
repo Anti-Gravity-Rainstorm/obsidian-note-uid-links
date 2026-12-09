@@ -1,0 +1,9 @@
+{
+  "id": "note-uid-links",
+  "name": "Note UID Links",
+  "version": "0.5.2",
+  "minAppVersion": "1.15.1",
+  "description": "Assign UIDs to notes and PNG images, and resolve UID links and image embeds.",
+  "author": "Note UID Links contributors",
+  "isDesktopOnly": true
+}
